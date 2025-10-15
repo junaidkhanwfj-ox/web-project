@@ -1,0 +1,198 @@
+
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" type="image/x-icon" href="https://scontent.fixe1-2.fna.fbcdn.net/v/t39.30808-6/434393174_401925225891335_7697757795484965173_n.jpg?_nc_cat=100&ccb=1-7&_nc_sid=6ee11a&_nc_ohc=nHibwofbdFsQ7kNvwGhg1m0&_nc_oc=AdlSPlu74folaeOAqhEi06Xr41AAtJWhtUE3VdE3IM8DtWkDEvXvjPTJPnUALa_bgm8&_nc_zt=23&_nc_ht=scontent.fixe1-2.fna&_nc_gid=wuI0zRJjQuZV6kEQkyvLuw&oh=00_AfeOQBa0pGmDh0Ji2_Yk14p5gEUIxwIeQ3nHJSsm9iEMDw&oe=68EA7B20">
+    <title>Contact Us - Payana Car Museum</title>
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+      body {
+        font-family: "Segoe UI", sans-serif;
+        line-height: 1.6;
+        background-color: #fff;
+        color: #333;
+      }
+      header {
+        background: darkgray;
+        color: #fff;
+        padding: 1rem 2rem;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        position: sticky;
+        top: 0;
+      }
+      header h1 {
+        font-size: 1.5rem;
+        letter-spacing: 2px;
+      }
+      nav ul {
+        display: flex;
+        list-style: none;
+      }
+      nav ul li a {
+        color: #fff;
+        text-decoration: none;
+        padding: 0.5rem 1rem;
+        transition: background 0.3s ease;
+      }
+      nav ul li a:hover {
+        background: #e0a80d;
+        border-radius: 5px;
+      }
+      .hero {
+        width: 100%;
+        height: 50vh;
+        background-image: url("https://www.team-bhp.com/forum/attachments/vintage-cars-classics-india/2617609d1718588691-payana-cart-car-vintage-car-museum-img20240615wa0064.jpg");
+        background-size: cover;
+        background-position: center;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        text-align: center;
+      }
+      .hero-text {
+        color: #fff;
+        padding: 20px;
+        border-radius: 10px;
+      }
+      .hero-text h1 {
+        font-size: 2.5rem;
+        margin-bottom: 0.5rem;
+      }
+      .contact-section {
+        padding: 50px 20px;
+        background: #f9f9f9;
+      }
+      .contact-container {
+        max-width: 800px;
+        margin: auto;
+        background: #fff;
+        padding: 30px;
+        border-radius: 10px;
+        box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+      }
+      .contact-container h2 {
+        margin-bottom: 20px;
+        text-align: center;
+        color: #b71c1c;
+      }
+      form {
+        display: flex;
+        flex-direction: column;
+      }
+      label {
+        margin: 10px 0 5px;
+        font-weight: bold;
+      }
+      input,
+      textarea {
+        padding: 10px;
+        border: 1px solid #ddd;
+        border-radius: 5px;
+      }
+      button {
+        margin-top: 15px;
+        padding: 12px;
+        background: #b71c1c;
+        color: white;
+        border: none;
+        border-radius: 5px;
+        cursor: pointer;
+        transition: background 0.3s;
+      }
+      button:hover {
+        background: #d32f2f;
+      }
+      footer {
+        background: #111;
+        color: #ddd;
+        text-align: center;
+        padding: 2rem;
+        margin-top: 30px;
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <h1>Payana Car Museum</h1>
+      <nav>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <section class="hero">
+      <div class="hero-text">
+        <h1>Contact Us</h1>
+        <p>For Join and see the Museum</p>
+      </div>
+    </section>
+
+    <section class="contact-section">
+      <div class="contact-container">
+        <h2>Send Us a Message</h2>
+        <form action="contacts.html" method="POST">
+          <label for="name">Name</label>
+          <input type="text" id="name" name="name" placeholder="Your Name" required/>
+
+          <label for="email">Email</label>
+          <input type="email" id="email" name="email" placeholder="Your Email" required />
+
+           <label for="Ph.no">Phone No</label>
+          <input type="number" id="number" name="number" placeholder="Your Name" required/>
+
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="5" placeholder="Your Message" required ></textarea>
+
+          <button type="submit">Send Message</button>
+        </form>
+      </div>
+      <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3896.895655404135!2d76.66570952585167!3d12.389917427362763!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3baf7700672be947%3A0x75adc120a576d7cf!2sPayana%20Car%20Museum!5e0!3m2!1sen!2sin!4v1759824537343!5m2!1sen!2sin" width="2000" height="600" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade" ></iframe>
+    </section>
+
+    <footer style="background-color:darkgray;color:black;padding: 40px 0;font-family: 'Times New Roman', Times, serif;">
+    <div style="display: flex;justify-content: space-between;max-width: 1700px;margin: auto;flex-wrap: wrap;">
+        <!-- First section -->
+        <div style="flex:1;min-width: 200px;padding: 15px;">
+            
+            <img src="https://scontent.fixe1-2.fna.fbcdn.net/v/t39.30808-6/434393174_401925225891335_7697757795484965173_n.jpg?_nc_cat=100&ccb=1-7&_nc_sid=6ee11a&_nc_ohc=nHibwofbdFsQ7kNvwGhg1m0&_nc_oc=AdlSPlu74folaeOAqhEi06Xr41AAtJWhtUE3VdE3IM8DtWkDEvXvjPTJPnUALa_bgm8&_nc_zt=23&_nc_ht=scontent.fixe1-2.fna&_nc_gid=wuI0zRJjQuZV6kEQkyvLuw&oh=00_AfeOQBa0pGmDh0Ji2_Yk14p5gEUIxwIeQ3nHJSsm9iEMDw&oe=68EA7B20" width="150" height="150" alt="logo">
+            <p style="font-size: 17px;">Payana Car Museum</p>
+        </div>
+        <!-- second section -->
+        <div style="flex:1;min-width: 200px;padding: 15px;">
+            <h3>Quick links</h3>
+            <p><a href="index.html">Home</a></p>
+              <p><a href="about.html">About</a></p>
+               <p><a href="contact.html">Contact</a></p>
+        </div>
+        <!-- third section -->
+        <div style="flex:1;min-width: 200px;padding: 15px;">
+            <h3>Contact info</h3>
+            <p>Email:junaidkhan240k@gmail.com</p>
+            <p>ph no:8867712833</p>
+            <p>address:Mysuru</p>
+        </div>
+        <!-- fourth section -->
+         <div style="flex:1;min-width: 200px;padding: 15px;">
+            <h3>Follow us</h3>
+            <p><a href="https://www.facebook.com/">Facebook</a></p>
+            <p><a href="https://www.instagram.com/">Instagram</a></p>
+            <p><a href="https://in.linkedin.com/">Linkdin</a></p>
+            <p><a href="https://x.com/?lang=en-in">Twitter</a></p>
+         </div>
+    </div>
+  <hr>
+      <p>&copy; 2025 Payana Car Museum. All rights reserved.</p>
+    </footer>
+  </body>
+</html>
